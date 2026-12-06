@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1918
     height: 988
   m_ShowMode: 4
-  m_Title: Scene
+  m_Title: Game
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -118,11 +118,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 1
-<<<<<<< HEAD
-  controlID: 78
-=======
-  controlID: 82
->>>>>>> fdfe43b1bd617b24d24d963f48965490b17d67d9
+  controlID: 141
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -148,11 +144,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-<<<<<<< HEAD
-  controlID: 79
-=======
-  controlID: 83
->>>>>>> fdfe43b1bd617b24d24d963f48965490b17d67d9
+  controlID: 142
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -178,11 +170,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-<<<<<<< HEAD
-  controlID: 80
-=======
-  controlID: 84
->>>>>>> fdfe43b1bd617b24d24d963f48965490b17d67d9
+  controlID: 76
   draggingID: 0
 --- !u!114 &8
 MonoBehaviour:
@@ -208,7 +196,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 81
+  controlID: 77
   draggingID: 0
 --- !u!114 &9
 MonoBehaviour:
@@ -229,8 +217,8 @@ MonoBehaviour:
     y: 0
     width: 288
     height: 533
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 17}
   m_Panes:
   - {fileID: 17}
@@ -284,15 +272,9 @@ MonoBehaviour:
     y: 533
     width: 1332
     height: 399
-<<<<<<< HEAD
   m_MinSize: {x: 231, y: 276}
   m_MaxSize: {x: 10001, y: 10026}
   m_ActualView: {fileID: 21}
-=======
-  m_MinSize: {x: 100, y: 100}
-  m_MaxSize: {x: 4000, y: 4000}
-  m_ActualView: {fileID: 22}
->>>>>>> fdfe43b1bd617b24d24d963f48965490b17d67d9
   m_Panes:
   - {fileID: 21}
   - {fileID: 22}
@@ -322,11 +304,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 112}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-<<<<<<< HEAD
-  controlID: 147
-=======
-  controlID: 125
->>>>>>> fdfe43b1bd617b24d24d963f48965490b17d67d9
+  controlID: 143
   draggingID: 0
 --- !u!114 &13
 MonoBehaviour:
@@ -347,8 +325,8 @@ MonoBehaviour:
     y: 0
     width: 586
     height: 621
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 23}
   m_Panes:
   - {fileID: 23}
@@ -444,8 +422,8 @@ MonoBehaviour:
       sizeOverridden: 0
     - dockPosition: 0
       containerId: overlay-toolbar__top
-      displayed: 1
-      id: Package Management/Package Manager
+      displayed: 0
+      id: Unsupported User Elements
       index: 2
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
       floating: 0
@@ -458,8 +436,8 @@ MonoBehaviour:
       sizeOverridden: 0
     - dockPosition: 0
       containerId: overlay-toolbar__top
-      displayed: 0
-      id: Unsupported User Elements
+      displayed: 1
+      id: Package Management/Package Manager
       index: 3
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
       floating: 0
@@ -486,7 +464,7 @@ MonoBehaviour:
       sizeOverridden: 0
     - dockPosition: 0
       containerId: overlay-toolbar__top
-      displayed: 1
+      displayed: 0
       id: Services/AI
       index: 5
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
@@ -556,8 +534,8 @@ MonoBehaviour:
       sizeOverridden: 0
     - dockPosition: 1
       containerId: overlay-toolbar__top
-      displayed: 0
-      id: Editor Controls/Modes
+      displayed: 1
+      id: Editor Controls/Search
       index: 3
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
       floating: 0
@@ -571,7 +549,7 @@ MonoBehaviour:
     - dockPosition: 1
       containerId: overlay-toolbar__top
       displayed: 1
-      id: Editor Controls/Search
+      id: Editor Controls/Modes
       index: 4
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
       floating: 0
@@ -795,31 +773,12 @@ MonoBehaviour:
     m_DynamicPanelBehaviorModified: 0
   m_SceneHierarchy:
     m_TreeViewState:
-<<<<<<< HEAD
-      scrollPos: {x: 0, y: 906}
-      m_SelectedIDs:
-      - m_rawData: 568105584918830170
-      m_LastClickedID:
-        m_rawData: 0
-      m_ExpandedIDs:
-      - m_rawData: 568105589213743800
-      - m_rawData: 568105589213746728
-      - m_rawData: 568105589213747706
-      - m_rawData: 568105589213750634
-      - m_rawData: 568105589213751612
-      - m_rawData: 568105589213754540
-      - m_rawData: 568105589213756046
-=======
-      scrollPos: {x: 0, y: 4746}
+      scrollPos: {x: 0, y: 0}
       m_SelectedIDs: []
       m_LastClickedID:
         m_rawData: 0
       m_ExpandedIDs:
-      - m_rawData: 568105589213728670
-      - m_rawData: 568105589213754820
-      - m_rawData: 568105589213756024
-      - m_rawData: 568105584918829148
->>>>>>> fdfe43b1bd617b24d24d963f48965490b17d67d9
+      - m_rawData: 568105589213756046
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1443,15 +1402,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-<<<<<<< HEAD
-    m_Target: {x: 91.43488, y: 32.910538, z: -0.77932376}
+    m_Target: {x: 70.16798, y: 13.636726, z: -0.50244695}
     speed: 2
-    m_Value: {x: 91.43488, y: 32.910538, z: -0.77932376}
-=======
-    m_Target: {x: 659.2271, y: -90.441826, z: -0.725649}
-    speed: 2
-    m_Value: {x: 661.81775, y: -87.73346, z: -0.66271544}
->>>>>>> fdfe43b1bd617b24d24d963f48965490b17d67d9
+    m_Value: {x: 72.691956, y: 13.631356, z: -0.47661632}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1502,15 +1455,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-<<<<<<< HEAD
-    m_Target: 79.92213
+    m_Target: 59.984226
     speed: 2
-    m_Value: 79.92213
-=======
-    m_Target: 146.14565
-    speed: 2
-    m_Value: 139.8523
->>>>>>> fdfe43b1bd617b24d24d963f48965490b17d67d9
+    m_Value: 57.401173
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1872,18 +1819,14 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 79}
     m_SelectedIDs:
-    - m_rawData: 568105584918830146
+    - m_rawData: 568105584918830128
     m_LastClickedID:
-      m_rawData: 568105584918830146
+      m_rawData: 568105584918830128
     m_ExpandedIDs:
-    - m_rawData: 568105589213754748
+    - m_rawData: 568105589213754750
     - m_rawData: 0
-<<<<<<< HEAD
-    - m_rawData: 568105584918830092
+    - m_rawData: 568105584918830074
     - m_rawData: 568105587066273791
-=======
-    - m_rawData: 568105584918830234
->>>>>>> fdfe43b1bd617b24d24d963f48965490b17d67d9
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1917,7 +1860,6 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918830234
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1945,11 +1887,10 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_rawData: 568105584918830170
+    m_SelectedInstanceIDs: []
     m_LastClickedEntityId:
-      m_rawData: 568105584918830170
-    m_HadKeyboardFocusLastEvent: 1
+      m_rawData: 0
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
